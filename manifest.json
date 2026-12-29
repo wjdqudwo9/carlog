@@ -1,0 +1,19 @@
+{
+  "name": "마이 카케부 - 내 차 관리 차계부",
+  "short_name": "마이 카케부",
+  "description": "정비 이력, 영수증 사진, 주유 기록, 교체 예정일 달력을 한 번에 관리하는 스마트폰 차계부",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f6fb",
+  "theme_color": "#2563eb",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

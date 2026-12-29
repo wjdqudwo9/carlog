@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="마이 카케부 아이콘">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- Car body -->
+  <path d="M112 292c0-20 12-38 30-45l24-56c10-23 32-39 58-39h64c26 0 48 16 58 39l24 56c18 7 30 25 30 45v44c0 11-9 20-20 20h-16v20c0 13-11 24-24 24h-12c-13 0-24-11-24-24v-20H208v20c0 13-11 24-24 24h-12c-13 0-24-11-24-24v-20h-16c-11 0-20-9-20-20v-44z" fill="#ffffff"/>
+  <!-- Windshield -->
+  <path d="M180 232l17-40c5-11 15-18 27-18h64c12 0 22 7 27 18l17 40H180z" fill="#dbeafe"/>
+  <!-- Headlights -->
+  <circle cx="158" cy="296" r="18" fill="#fde047"/>
+  <circle cx="354" cy="296" r="18" fill="#fde047"/>
+  <!-- Grille -->
+  <rect x="206" y="286" width="100" height="20" rx="10" fill="#bfdbfe"/>
+  <!-- Badge dot -->
+  <circle cx="388" cy="128" r="46" fill="#10b981" stroke="#ffffff" stroke-width="10"/>
+  <path d="M368 128l14 14 26-28" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
